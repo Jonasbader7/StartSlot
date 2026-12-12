@@ -1,0 +1,15 @@
+(The helper typed the question into the chat and clicked send. The assistant answered.)
+
+Title: KI-Assistent
+Visible form fields: [text field "Tippe hier deine Frage ein."] [button send] [button "Neue Suche beginnen"] [button close "X"]
+
+KI-Assistent
+Was möchtest du wissen?
+You: How do I book a train ticket to the Jungfraujoch?
+Assistant: I can help you book here: I'll find round-trip connections and prices, then guide you through booking and payment.
+To get started, please tell me:
+- Your travel date and departure station
+- The number and ages of travellers
+- Which reduction card or travel pass each person holds, if any
+Tippe hier deine Frage ein.
+Künstliche Intelligenz kann Fehler machen. Bitte prüfe wichtige Informationen. Hier erfährst du mehr.

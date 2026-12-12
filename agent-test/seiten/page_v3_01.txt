@@ -1,0 +1,27 @@
+(The helper opened the URL. For about 10 seconds the page showed only "Loading..." and a spinner, then this page appeared.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/date
+Title: Wann möchten Sie auf das Jungfraujoch fahren? - Top of Travel | jungfrau.ch
+Visible steps on the left: Datum (current) · Verbindung · Personen
+Visible form fields: [link "Hier Promocode eingeben."] [calendar: each day number is a button; days 1–22 November are greyed out] [button "Weitere Monate anzeigen"] [button "Weiter" (greyed out, bottom right)] [user icon (top right)]
+
+Jungfraujoch – Top of Europe Sitzplatzreservation
+Wann möchten Sie auf das Jungfraujoch fahren?
+Hier Promocode eingeben.
+November 2026
+Mo Di Mi Do Fr Sa So
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+Dezember 2026
+1 … 31
+Januar 2027
+1 … 31
+Februar 2027
+1 … 28
+März 2027
+1 … 31
+Weitere Monate anzeigen
+Weiter
+AGB
+Datenschutz
+Cookies
+Pauschalreiserichtlinie

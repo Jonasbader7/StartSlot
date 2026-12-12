@@ -1,0 +1,18 @@
+(There is no field named "Verbindung". The helper typed "Kleine Scheidegg" into the empty field "Von". A suggestion list "Mögliche Abfahrtsorte" opened below it.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/trip-selection
+Title: Bitte wählen Sie Ihre Verbindung - Top of Travel | jungfrau.ch
+Visible steps on the left: Datum · Verbindung (current) · Personen
+Visible form fields: [text field "Von" = "Kleine Scheidegg"] [suggestion list "Mögliche Abfahrtsorte": link "Kleine Scheidegg"]
+
+28. Nov. 2026
+Jungfraujoch – Top of Europe Sitzplatzreservation
+Bitte wählen Sie Ihre Verbindung
+Von
+Kleine Scheidegg
+Mögliche Abfahrtsorte
+Kleine Scheidegg
+AGB
+Datenschutz
+Cookies
+Pauschalreiserichtlinie

@@ -1,0 +1,21 @@
+(The helper clicked "Weiter". The next step opened.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/passengers
+Title: Für wen soll das Ticket gebucht werden? - Top of Travel | jungfrau.ch
+Visible steps on the left: Datum · Verbindung · Personen (current)
+Visible form fields: [button "Person hinzufügen +"] [button "Zum Login"] [button "Zurück"] [button "Zum Warenkorb"]
+
+28. Nov. 2026
+Kleine Scheidegg ⇄ Jungfraujoch
+08:27 → 09:11 … 11:15 → 11:54
+Für wen soll das Ticket gebucht werden?
+Erfassen Sie hier alle Reisenden die eine Reservation benötigen.
+Person hinzufügen
+Loggen Sie sich ein, um bereits erfasste Personendaten zu verwenden.
+Zum Login
+Zurück
+Zum Warenkorb
+AGB
+Datenschutz
+Cookies
+Pauschalreiserichtlinie

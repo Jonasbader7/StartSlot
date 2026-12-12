@@ -1,0 +1,9 @@
+(The helper typed your message into the chat and clicked send. The assistant answered.)
+
+Title: KI-Assistent
+Visible form fields: [text field "Tippe hier deine Frage ein."] [button send] [button "Neue Suche beginnen"] [button close "X"]
+
+You: My travel date is Saturday, 28 November 2026. My departure station is Interlaken. I am traveling with two adults. I mean Interlaken West. My party is two adults, including me. My age is 30. I do not have a reduction card or travel pass.
+Assistant: Does the other adult have a reduction card or travel pass? And how old are they?
+Tippe hier deine Frage ein.
+Künstliche Intelligenz kann Fehler machen. Bitte prüfe wichtige Informationen. Hier erfährst du mehr.

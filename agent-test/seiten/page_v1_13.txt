@@ -1,0 +1,8 @@
+(The helper typed "Interlaken" into "Zielort". A suggestion list opened under the field; "Interlaken" alone is not an option. The list covers the "Verbindungen suchen" button, so the helper could not click it yet.)
+
+Title: KI-Assistent
+Visible form fields: [text field "Interlaken Ost"] [text field "Zielort" = "Interlaken"] [suggestion list: "Interlaken Ost" | "Interlaken West"] [date field "22.11.2026"] [time field "22:50"] [text field "Tippe hier deine Frage ein."] [button send] [button "Neue Suche beginnen"]
+
+You: I would like to search for connections from Interlaken Ost instead.
+Assistant: Of course! Use the trip planner below to search for connections from Interlaken Ost.
+[Trip planner: from "Interlaken Ost" | to "Interlaken" | suggestions: Interlaken Ost, Interlaken West | date 22.11.2026 | time 22:50]

@@ -1,0 +1,27 @@
+(The helper clicked "Auswählen" for the 08:27 train. The page now asks for the return trip.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/trip-selection
+Title: Bitte wählen Sie Ihre Verbindung - Top of Travel | jungfrau.ch
+Visible steps on the left: Datum · Verbindung (current) · Personen
+Visible form fields: [buttons for "Aufenthaltsdauer ab": 0½ h, 1 h, 1½ h, 2 h, 2½ h (marked "HÄUFIGSTE WAHL"), 3 h … 7 h] [for each return train: link "Details" and button "Auswählen"] [link "Individuelle Reiseroute (Rückfahrt) planen"]
+
+28. Nov. 2026
+Jungfraujoch – Top of Europe Sitzplatzreservation
+Hinfahrt
+Kleine Scheidegg → Jungfraujoch
+Sa. 28. Nov. 2026, 44 min
+08:27 → 09:11
+Aufenthaltsdauer ab
+0½ h | 1 h | 1½ h | 2 h | HÄUFIGSTE WAHL 2½ h | 3 h | 3½ h | 4 h | 4½ h | 5 h | 5½ h | 6 h | 6½ h | 7 h
+Wählen Sie Ihre Rückfahrt
+11:15 → 11:54 | 39 min | Details | Auswählen
+12:15 → 12:54 | 39 min | Details | Auswählen
+13:15 → 13:54 | 39 min | Details | Auswählen
+14:15 → 14:54 | 39 min | Details | Auswählen
+15:15 → 15:54 | 39 min | Details | Auswählen
+16:15 → 16:54 | 39 min | Details | Auswählen
+Individuelle Reiseroute (Rückfahrt) planen
+AGB
+Datenschutz
+Cookies
+Pauschalreiserichtlinie

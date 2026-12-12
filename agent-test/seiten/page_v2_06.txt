@@ -1,0 +1,26 @@
+(The helper clicked "Kleine Scheidegg" in the suggestion list. A list of connections appeared.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/trip-selection
+Title: Bitte wählen Sie Ihre Verbindung - Top of Travel | jungfrau.ch
+Visible steps on the left: Datum · Verbindung (current) · Personen
+Visible form fields: [text field "Von" = "Kleine Scheidegg"] [field "Nach" = "Jungfraujoch – Top of Europe"] [toggle "Abfahrt" | "Ankunft"] [time selector "08:00 Uhr"] [for each connection: link "Details" and button "Auswählen"] [link "Individuelle Reiseroute (Hinweg) planen"]
+
+28. Nov. 2026
+Jungfraujoch – Top of Europe Sitzplatzreservation
+Bitte wählen Sie Ihre Verbindung
+Von: Kleine Scheidegg
+Nach: Jungfraujoch – Top of Europe
+Abfahrt | Ankunft
+08:00 Uhr (time options: 08:00 Uhr, 08:30 Uhr, 09:00 Uhr … 14:00 Uhr)
+08:27 → 09:11 | 44 min | Details | Auswählen
+09:27 → 10:11 | 44 min | Details | Auswählen
+10:27 → 11:11 | 44 min | Details | Auswählen
+11:27 → 12:11 | 44 min | Details | Auswählen
+12:27 → 13:11 | 44 min | Details | Auswählen
+13:27 → 14:11 | 44 min | Details | Auswählen
+14:27 → 15:11 | 44 min | Details | Auswählen
+Individuelle Reiseroute (Hinweg) planen
+AGB
+Datenschutz
+Cookies
+Pauschalreiserichtlinie

@@ -1,0 +1,10 @@
+(The helper selected "Interlaken West" in "Zielort" and clicked "Verbindungen suchen". A list of connections appeared in the chat.)
+
+Title: KI-Assistent
+Visible form fields: [a "+" button next to each connection] [text field "Tippe hier deine Frage ein."] [button send] [button "Neue Suche beginnen"]
+
+Connections (from Interlaken Ost to Interlaken West, date 22.11.2026, from 22:50):
+Richtung Interlaken W… | 23:46 → Ankunft 23:50 | Dauer 11min | Gleis Stop A | Umst. Direkt | +
+Richtung Interlaken, R… | 23:51 → Ankunft 23:57 | Dauer 13min | Gleis Stop C | Umst. Direkt | +
+Richtung Interlaken, R… | 00:51 → Ankunft 00:57 | Dauer 13min | Gleis Stop C | Umst. Direkt | +
+Richtung Interlaken, R… | 04:47 → Ankunft 04:53 | Dauer 13min | Gleis Stop C | Umst. Direkt | +

@@ -1,0 +1,13 @@
+(The helper clicked "Person hinzufügen". A form opened over the page.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/passengers
+Title: Für wen soll das Ticket gebucht werden? - Top of Travel | jungfrau.ch
+Visible form fields: [text field "Vorname"] [text field "Nachname"] [date field "Geburtsdatum" (TT.MM.JJJJ)] [button "Weitere Person hinzufügen"] [button "Speichern"]
+
+Person #1
+Persönliche Daten
+Vorname
+Nachname
+Geburtsdatum
+Weitere Person hinzufügen
+Speichern

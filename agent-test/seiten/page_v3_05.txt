@@ -1,0 +1,8 @@
+(The promo code window is still open and covers the page, so the helper could not reach "Weitere Monate anzeigen". Nothing changed.)
+
+Title: Wann möchten Sie auf das Jungfraujoch fahren? - Top of Travel | jungfrau.ch
+Visible form fields: [text field "Promocode" (empty)] [button "Promocode einlösen" (greyed out)] [button close "X"]
+
+Geben Sie Ihren Promocode hier ein.
+Promocode
+Promocode einlösen

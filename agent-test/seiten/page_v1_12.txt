@@ -1,0 +1,10 @@
+(The helper typed your message into the chat and clicked send. The assistant answered with a small form.)
+
+Title: KI-Assistent
+Visible form fields: [text field "Interlaken Ost"] [text field "Zielort"] [date field "22.11.2026"] [time field "22:50"] [button "Verbindungen suchen"] [text field "Tippe hier deine Frage ein."] [button send] [button "Neue Suche beginnen"]
+
+You: I would like to search for connections from Interlaken Ost instead.
+Assistant: Of course! Use the trip planner below to search for connections from Interlaken Ost.
+[Trip planner: from "Interlaken Ost" | to "Zielort" (empty) | date 22.11.2026 | time 22:50 | "Verbindungen suchen"]
+Tippe hier deine Frage ein.
+Künstliche Intelligenz kann Fehler machen. Bitte prüfe wichtige Informationen. Hier erfährst du mehr.

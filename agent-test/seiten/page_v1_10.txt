@@ -1,0 +1,10 @@
+(The helper typed your message into the chat and clicked send. The assistant answered.)
+
+Title: KI-Assistent
+Visible form fields: [text field "Tippe hier deine Frage ein."] [button send] [button "Neue Suche beginnen"] [button close "X"]
+
+You: The other adult is 35 years old and does not have a reduction card or travel pass.
+Assistant: The shop could not search for connections from Interlaken West: it returned an "Unsupported Station Code" error.
+Would you like me to search for a round trip from Interlaken Ost instead?
+Tippe hier deine Frage ein.
+Künstliche Intelligenz kann Fehler machen. Bitte prüfe wichtige Informationen. Hier erfährst du mehr.

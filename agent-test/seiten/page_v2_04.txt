@@ -1,0 +1,17 @@
+(The helper clicked "Weiter". The next step opened.)
+
+URL: https://top-of-travel.jungfrau.ch/de/booking/joch-epr/1/trip-selection
+Title: Bitte wählen Sie Ihre Verbindung - Top of Travel | jungfrau.ch
+Visible steps on the left: Datum · Verbindung (current) · Personen
+Visible form fields: [text field "Von" (empty)] [field "Nach" = "Jungfraujoch – Top of Europe"] [a map picture of the region with the stations Grindelwald, Kleine Scheidegg and others]
+
+28. Nov. 2026
+Jungfraujoch – Top of Europe Sitzplatzreservation
+Bitte wählen Sie Ihre Verbindung
+Von
+Nach
+Jungfraujoch – Top of Europe
+AGB
+Datenschutz
+Cookies
+Pauschalreiserichtlinie

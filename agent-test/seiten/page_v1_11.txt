@@ -1,0 +1,10 @@
+(The helper clicked "Neue Suche beginnen". The chat was cleared and started over.)
+
+Title: KI-Assistent
+Visible form fields: [text field "Tippe hier deine Frage ein."] [button microphone] [button send] [button close "X"]
+
+KI-Assistent
+Ich bin der KI-Assistent der Jungfraubahnen.
+Was möchtest du wissen?
+Tippe hier deine Frage ein.
+Künstliche Intelligenz kann Fehler machen. Bitte prüfe wichtige Informationen. Hier erfährst du mehr.

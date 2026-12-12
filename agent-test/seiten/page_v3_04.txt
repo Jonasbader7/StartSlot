@@ -1,0 +1,8 @@
+(The helper clicked "Hier Promocode eingeben.". A small window opened over the page.)
+
+Title: Wann möchten Sie auf das Jungfraujoch fahren? - Top of Travel | jungfrau.ch
+Visible form fields: [text field "Promocode" (empty)] [button "Promocode einlösen" (greyed out)] [button close "X"]
+
+Geben Sie Ihren Promocode hier ein.
+Promocode
+Promocode einlösen

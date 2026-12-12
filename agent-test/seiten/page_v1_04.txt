@@ -1,0 +1,48 @@
+(The helper clicked "Suche". A new page opened.)
+
+URL: https://www.jungfrau.ch/de-ch/suche/
+Title: Suche | jungfrau.ch
+Visible form fields: [text field "Suchbegriff eingeben …"] [button "Suchen"] [button "Assistent öffnen"]
+
+ENTDECKEN
+UNTERNEHMEN
+KARRIERE
+DE
+EN
+FR
+LIVE
+ERLEBEN & ENTDECKEN
+PLANEN & BUCHEN
+Suche
+Auf jungfrau.ch suchen
+Suchen
+Suche nicht erfolgreich? Frag unseren KI-Assistenten!
+Tickets, Anreise, Wetter, Wanderungen – er kennt die Antwort. Stell deine Frage in eigenen Worten und jeder Sprache.
+Assistent öffnen
+KONTAKT
+KI-Assistent
+Hilfe und Kontakt
+SERVICES
+Unternehmen
+Karriere / Jobs
+Häufige Fragen
+Geschichten der Jungfraubahnen
+Preise & Prospekte
+Gutscheine für die Jungfrau Region
+Anreise, Bahnhöfe und Parking
+Gütertransport
+Suche
+NEWSLETTER
+Regelmässig über Angebote und Neuigkeiten informiert sein.
+Newsletter abonnieren
+BESUCHEN SIE UNS AUCH AUF
+PARTNER DER JUNGFRAUBAHNEN
+© Jungfraubahnen Management AG
+Impressum
+Fahrgastrechte
+Pauschalreiserichtlinie
+ANB
+AGB
+Datenschutz
+Hosted by nine.ch
+Cookie-Einstellungen
